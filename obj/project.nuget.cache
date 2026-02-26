@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Lp2a9BJN/qs=",
+  "success": true,
+  "projectFilePath": "/Users/jmartinezlopez/Documents/Academy25-26/Level3/Week1/Day4/blogapijlmv2/blogapijlmv2.csproj",
+  "expectedPackageFiles": [
+    "/Users/jmartinezlopez/.nuget/packages/microsoft.aspnetcore.openapi/9.0.11/microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "/Users/jmartinezlopez/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
