@@ -5,18 +5,16 @@ using System.Threading.Tasks;
 using blogapijlmv2.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace blogapijlmv2.Services.Context;
+namespace blogapijlmv2.Services.DataContex;
 
-public class Context : DbContext
+public class DataContext :DbContext
 {
 
-public Context(DbContextOptions options) : base(options)
+public DataContext(DbContextOptions options) : base(options)
 {
-    
+   
 }
 
 public DbSet<UserModel> UserInfo {get; set;}
 public DbSet<BlogItemModel> BlogInfo {get; set;}
-
-
 }

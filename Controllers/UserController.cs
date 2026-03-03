@@ -21,7 +21,7 @@ public class UserController : ControllerBase
 
     //Fucntion to add our user type of CreateAccountDTO call UserTodadd this will return bool once our ujser is added
     //Add user
-    public bool AddUser(CreateAccountDTO UserToAdd)
+    public bool AddUuser(CreateAccountDTO UserToAdd)
     {
         return _data.AddUser(UserToAdd);
     }
