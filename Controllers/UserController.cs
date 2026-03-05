@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using blogapijlmv2.Models;
 using blogapijlmv2.Models.DTO;
 using blogapijlmv2.Services;
 using Microsoft.AspNetCore.Mvc;
@@ -21,8 +22,38 @@ public class UserController : ControllerBase
 
     //Fucntion to add our user type of CreateAccountDTO call UserTodadd this will return bool once our ujser is added
     //Add user
-    public bool AddUuser(CreateAccountDTO UserToAdd)
+    [HttpPost("AddUser")]
+    public bool AddUser(CreateAccountDTO UserToAdd)
     {
         return _data.AddUser(UserToAdd);
     }
+
+    //GetAllUsers
+    [HttpGet("GetAllUsers")]
+
+    public IEnumerable<UserModel> GetAllUsers()
+    {
+        return _data.GetAllUsers();   
+    }
+
+
+    //GetUserByUsername
+
+    [HttpGet("GetUserByUserName")]
+
+    public UserIdDTO GetUserDTOUserName(string username)
+    {
+        return _data.GetUserIdDTOByUserName(username);
+    }
+
+
+    //Login Endpoint
+
+    [HttpPost("Login")]
+
+    public IActionResult Login([FromBody] LoginDTO User)
+    {
+        return _data.Login(User);
+    }
+
 }
